@@ -1,0 +1,10 @@
+Agenda Widget shows your upcoming events as a plain list on the home screen, with a transparent background.
+
+* Shows date, time, title and location, with each calendar's color
+* Covers the next 60 days, up to 50 events
+* Tap an event to open it in your calendar app
+* Choose which calendars to show
+* Adjustable font size
+* Updates when your calendar changes
+
+The app reads the calendars already on your device. It only asks for calendar access, has no internet permission, and contains no ads or tracking.

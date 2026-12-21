@@ -1,0 +1,10 @@
+Das Agenda-Widget zeigt deine nächsten Termine als schlichte Liste auf dem Startbildschirm, mit transparentem Hintergrund.
+
+* Datum, Uhrzeit, Titel und Ort, dazu die Farbe des Kalenders
+* Die nächsten 60 Tage, bis zu 50 Termine
+* Antippen öffnet den Termin in deiner Kalender-App
+* Kalender einzeln auswählbar
+* Einstellbare Schriftgröße
+* Aktualisiert sich, wenn sich dein Kalender ändert
+
+Die App liest die Kalender, die bereits auf deinem Gerät sind. Sie braucht nur Kalenderzugriff, hat keine Internetberechtigung und enthält weder Werbung noch Tracking.

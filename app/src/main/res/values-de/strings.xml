@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Agenda-Widget</string>
+    <string name="widget_description">Deine nächsten Termine</string>
+    <string name="no_events">Keine anstehenden Termine</string>
+    <string name="needs_permission">Tippen, um Kalenderzugriff zu erlauben</string>
+    <string name="no_title">(Kein Titel)</string>
+    <string name="no_calendar_app">Keine Kalender-App gefunden</string>
+    <string name="intro">Zeigt deine nächsten Termine auf dem Startbildschirm.</string>
+    <string name="allow">Kalenderzugriff erlauben</string>
+    <string name="open_settings">Kalenderzugriff in den App-Einstellungen erlauben</string>
+    <string name="add_widget">Widget zum Startbildschirm hinzufügen</string>
+    <string name="add_manually">Startbildschirm lange drücken, „Widgets“ und dann „Agenda-Widget“ wählen.</string>
+    <string name="text_size">Schriftgröße</string>
+    <string name="text_size_value">%1$d sp</string>
+    <string name="calendars">Kalender</string>
+    <string name="no_calendars">Keine Kalender gefunden</string>
+    <string name="done">Fertig</string>
+</resources>

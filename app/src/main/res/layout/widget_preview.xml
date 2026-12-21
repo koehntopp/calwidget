@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Static sample shown in the widget picker. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1B2466"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:padding="12dp"
+    tools:ignore="HardcodedText">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:layout_marginEnd="7dp"
+            android:importantForAccessibility="no"
+            android:background="#E8262D" />
+
+        <TextView
+            style="@style/EventText"
+            android:layout_width="125dp"
+            android:text="30.11.–21.12."
+            android:textColor="@color/text_secondary" />
+
+        <TextView
+            style="@style/EventText"
+            android:text="Urlaub" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:layout_marginEnd="7dp"
+            android:importantForAccessibility="no"
+            android:background="#FFD166" />
+
+        <TextView
+            style="@style/EventText"
+            android:layout_width="125dp"
+            android:text="18.12. 18:00"
+            android:textColor="@color/text_secondary" />
+
+        <TextView
+            style="@style/EventText"
+            android:text="Tennis" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:layout_marginEnd="7dp"
+            android:importantForAccessibility="no"
+            android:background="#A97BE0" />
+
+        <TextView
+            style="@style/EventText"
+            android:layout_width="125dp"
+            android:text="21.12."
+            android:textColor="@color/text_secondary" />
+
+        <TextView
+            style="@style/EventText"
+            android:text="Bioabfall" />
+    </LinearLayout>
+</LinearLayout>

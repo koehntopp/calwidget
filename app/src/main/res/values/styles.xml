@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <dimen name="event_text_size">17sp</dimen>
+    <!-- Medium weight: regular is too thin to read on a busy wallpaper. -->
+    <string name="event_font" translatable="false">sans-serif-medium</string>
+
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.Light" />
+
+    <style name="SettingsHeading">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">24dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- The soft shadow keeps white text readable on bright wallpapers. -->
+    <style name="EventText">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">@string/event_font</item>
+        <item name="android:textSize">@dimen/event_text_size</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:shadowColor">#B3000000</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">3</item>
+    </style>
+</resources>

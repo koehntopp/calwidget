@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Agenda Widget</string>
+    <string name="widget_description">Your upcoming calendar events</string>
+    <string name="no_events">No upcoming events</string>
+    <string name="needs_permission">Tap to allow calendar access</string>
+    <string name="no_title">(No title)</string>
+    <string name="no_calendar_app">No calendar app found</string>
+    <string name="intro">Shows your upcoming events on the home screen.</string>
+    <string name="allow">Allow calendar access</string>
+    <string name="open_settings">Open app settings to allow calendar access</string>
+    <string name="add_widget">Add widget to home screen</string>
+    <string name="add_manually">Long-press the home screen, choose Widgets, then Agenda Widget.</string>
+    <string name="text_size">Font size</string>
+    <string name="text_size_value">%1$d sp</string>
+    <string name="calendars">Calendars</string>
+    <string name="no_calendars">No calendars found</string>
+    <string name="done">Done</string>
+</resources>
